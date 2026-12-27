@@ -1,12 +1,12 @@
 # Werkstudent, Praktikum und Trainee: Jobs in Deutschland
 
-Werkstudent-Jobs, Praktika, Abschlussarbeiten und Trainee-Stellen in Deutschland, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 85. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
+Werkstudent-Jobs, Praktika, Abschlussarbeiten und Trainee-Stellen in Deutschland, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 89. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
 
-## 85 Stellen nach Kategorie
+## 89 Stellen nach Kategorie
 
-- [Werkstudent](#werkstudent): 38
-- [Praktikum](#praktikum): 32
-- [Abschlussarbeit](#abschlussarbeit): 2
+- [Werkstudent](#werkstudent): 39
+- [Praktikum](#praktikum): 34
+- [Abschlussarbeit](#abschlussarbeit): 3
 - [Trainee und Berufseinstieg](#trainee-und-berufseinstieg): 13
 
 ## Mehr auf FoundRole
@@ -24,6 +24,7 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Betreuungshelferin / Werkstudentin (m/w/d) für die Eingliederungshilfe – 10,00 Stunden / Woche](https://de.foundrole.com/jobs/betreuungshelferin-werkstudentin-fur-die-eingliederungshilfe-10-00-stunden-woche-at-wohnstatten-fur-geistig-behinderte-in-essen-ggmbh-01a2b290-dc17-7cb8-b94e-2a36106b48f5?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Wohnstätten für geistig Behinderte in Essen gGmbH | Essen, Nordrhein-Westfalen | 18,95 €/Std. | 26.12.2026 |
 | [Working Student (m/f/d) Sourcing - Crane & Installation](https://de.foundrole.com/jobs/working-student-sourcing-crane-and-installation-at-nordex-group-01a21ed0-f430-72bc-a5ec-421617f25626?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Nordex Group | Hamburg, Hamburg | 17 €/Std. | 25.12.2026 |
 | [Werkstudent IT Security (m/w/d)](https://de.foundrole.com/jobs/werkstudent-it-security-at-l-bank-01a2a887-ecc6-7bea-8ba6-a14a2d8fbe6d?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | L-Bank | Karlsruhe, Baden-Württemberg | 17,79 €/Std. - 21,48 €/Std. | 24.12.2026 |
 | [Working Student, Service & Support (m/f/d)](https://de.foundrole.com/jobs/working-student-service-and-support-at-west-pharmaceutical-services-01a1f99b-c7f8-7680-9aee-e0859b915c32?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | West Pharmaceutical Services | Eschweiler, Nordrhein-Westfalen | 17.869 €/Jahr | 23.12.2026 |
@@ -67,6 +68,8 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Praktikant (m/w/d) Sommersemester 2027 \| Soziale Arbeit in Neuhausen-Nymphenburg](https://de.foundrole.com/jobs/praktikant-sommersemester-at-psychische-gesundheit-01a2a7e6-b4ad-7bc5-b9a3-77240a7af120?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Psychische Gesundheit | München, Bayern | 600 €/Monat | 26.12.2026 |
+| [Praktikum organische Synthese](https://de.foundrole.com/jobs/praktikum-organische-synthese-at-roche-01a2b336-6bb5-7689-8fc1-004c0c77de07?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Roche | Penzberg, Bayern | 2.382 €/Monat | 26.12.2026 |
 | [Praktikum Power Platform, Data Analytics und KI im Supplier Quality Management](https://de.foundrole.com/jobs/praktikum-power-platform-data-analytics-und-ki-im-supplier-quality-management-at-stihl-01a1f9c6-d527-777a-ac07-c6d3e16ea3db?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | STIHL | Waiblingen, Baden-Württemberg | 2.223 €/Monat | 25.12.2026 |
 | [Praktikum Konzeption eines Kostengünstigen Touch-Sensors](https://de.foundrole.com/jobs/praktikum-konzeption-eines-kostengunstigen-touch-sensors-at-stihl-01a1f9c3-afce-7896-b479-a3fc08f9041f?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | STIHL | Waiblingen, Baden-Württemberg | 2.223 €/Monat | 25.12.2026 |
 | [Bachelor of Arts - Public Management m/w/d - Einführungspraktikum](https://de.foundrole.com/jobs/bachelor-arts-public-management-einfuhrungspraktikum-at-landkreis-biberach-01a2a89e-1c79-791b-9b69-5fc7e73e0981?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Landkreis Biberach | Biberach an der Riß, Baden-Württemberg | 1.549 €/Monat | 25.12.2026 |
@@ -104,6 +107,7 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Abschlussarbeit Mobile Office](https://de.foundrole.com/jobs/abschlussarbeit-mobile-office-at-lidl-01a0f3c0-7f03-7940-b0c2-4133cdfc00ad?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Lidl | Neckarsulm, Baden-Württemberg | 1.000 €/Monat | 25.12.2026 |
 | [Abschlussarbeit Ansätze zur Reproduktion multiaxialer Belastungen durch uniaxiale Shakeranregung](https://de.foundrole.com/jobs/abschlussarbeit-ansatze-zur-reproduktion-multiaxialer-belastungen-durch-uniaxiale-shakeranregung-at-stihl-01a2077c-a7fe-7c6b-891b-ff0277c0fd9f?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | STIHL | Waiblingen, Baden-Württemberg | 1.000 €/Monat | 21.12.2026 |
 | [Abschlussarbeit Anwenderanalyse und Entwicklung innovativer Produktlösungen](https://de.foundrole.com/jobs/abschlussarbeit-anwenderanalyse-und-entwicklung-innovativer-produktlosungen-at-stihl-01a20740-58ec-73b1-9806-cbdb38aedfa1?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | STIHL | Waiblingen, Baden-Württemberg | 1.000 €/Monat | 21.12.2026 |
 
@@ -111,7 +115,7 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
-| [Pflegefachkraft (m/w/d) mit Perspektive Wohnbereichsleitung – Trainee Versmold](https://de.foundrole.com/jobs/pflegefachkraft-mit-perspektive-wohnbereichsleitung-trainee-at-evangelische-perthes-stiftung-ev-01a2a8e2-3ac3-790f-86a2-054266bbb9ed?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | evangelische perthes-stiftung e.v. | Versmold, Nordrhein-Westfalen | 3.476 €/Monat - 3.814 €/Monat | 24.12.2026 |
+| [Pflegefachkraft (m/w/d) mit Perspektive Wohnbereichsleitung – Trainee Versmold](https://de.foundrole.com/jobs/pflegefachkraft-mit-perspektive-wohnbereichsleitung-trainee-at-evangelische-perthes-stiftung-ev-01a2a8e2-3ac3-790f-86a2-054266bbb9ed?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Perthes-Stiftung | Versmold, Nordrhein-Westfalen | 3.476 €/Monat - 3.814 €/Monat | 24.12.2026 |
 | [Trainee (m/d/w) Accounting & Financial Reporting](https://de.foundrole.com/jobs/trainee-accounting-and-financial-reporting-at-dz-bank-01a25b49-2b35-7d85-9fe6-266c867e6c13?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | DZ BANK | Frankfurt am Main, Hessen | 73.000 €/Jahr | 23.12.2026 |
 | [Trainee 4.0 (m/d/w) Operations - Plattformbetreuung & Change Management](https://de.foundrole.com/jobs/trainee-4-0-operations-plattformbetreuung-and-change-management-at-dz-bank-01a25b49-1af4-7f8e-85ed-3f93dfc9f05c?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | DZ BANK | Frankfurt am Main, Hessen | 73.000 €/Jahr | 23.12.2026 |
 | [Trainee (w/d/m) Kapitalmärkte Handel](https://de.foundrole.com/jobs/trainee-kapitalmarkte-handel-at-dz-bank-01a25b48-cdf0-7d40-b22d-46c0bb45966a?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | DZ BANK | Frankfurt am Main, Hessen | 73.000 €/Jahr | 23.12.2026 |
