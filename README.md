@@ -1,13 +1,13 @@
 # Werkstudent, Praktikum und Trainee: Jobs in Deutschland
 
-Werkstudent-Jobs, Praktika, Abschlussarbeiten und Trainee-Stellen in Deutschland, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 89. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
+Werkstudent-Jobs, Praktika, Abschlussarbeiten und Trainee-Stellen in Deutschland, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 93. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
 
-## 89 Stellen nach Kategorie
+## 93 Stellen nach Kategorie
 
 - [Werkstudent](#werkstudent): 39
-- [Praktikum](#praktikum): 34
+- [Praktikum](#praktikum): 36
 - [Abschlussarbeit](#abschlussarbeit): 3
-- [Trainee und Berufseinstieg](#trainee-und-berufseinstieg): 13
+- [Trainee und Berufseinstieg](#trainee-und-berufseinstieg): 15
 
 ## Mehr auf FoundRole
 
@@ -68,6 +68,8 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Praktikant\*in (m/w/d) im „Forum Nachhaltiger Kakao e.V.“](https://de.foundrole.com/jobs/praktikant-im-forum-nachhaltiger-kakao-ev-at-deutsche-gesellschaft-fur-internationale-zusammenarbeit-giz-gmbh-01a2bc53-a511-7df9-a70a-0e0af9aea3b3?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH | Bonn, Nordrhein-Westfalen | 2.467 €/Monat | 28.12.2026 |
+| [Pharmazeut:in im Praktikum (PhiP) ab 11/27](https://de.foundrole.com/jobs/pharmazeut-in-im-praktikum-ab-11-at-vita-apotheke-01a2a819-f15f-7417-bc1e-cced966b34e3?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Vita Apotheke | Hamburg, Hamburg | 1.100 €/Monat - 2.300 €/Monat | 27.12.2026 |
 | [Praktikant (m/w/d) Sommersemester 2027 \| Soziale Arbeit in Neuhausen-Nymphenburg](https://de.foundrole.com/jobs/praktikant-sommersemester-at-psychische-gesundheit-01a2a7e6-b4ad-7bc5-b9a3-77240a7af120?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Psychische Gesundheit | München, Bayern | 600 €/Monat | 26.12.2026 |
 | [Praktikum organische Synthese](https://de.foundrole.com/jobs/praktikum-organische-synthese-at-roche-01a2b336-6bb5-7689-8fc1-004c0c77de07?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Roche | Penzberg, Bayern | 2.382 €/Monat | 26.12.2026 |
 | [Praktikum Power Platform, Data Analytics und KI im Supplier Quality Management](https://de.foundrole.com/jobs/praktikum-power-platform-data-analytics-und-ki-im-supplier-quality-management-at-stihl-01a1f9c6-d527-777a-ac07-c6d3e16ea3db?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | STIHL | Waiblingen, Baden-Württemberg | 2.223 €/Monat | 25.12.2026 |
@@ -115,6 +117,8 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Trainee Wohnbereichsleiter\*in (m/w/d) in Bielefeld Mitte \| Perthes-Haus](https://de.foundrole.com/jobs/trainee-wohnbereichsleiter-mitte-at-ev-johanneswerk-ggmbh-01a2bbfc-e111-75ae-b574-3becf66ccb2e?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | ev. johanneswerk ggmbh | Bielefeld, Nordrhein-Westfalen | 3.874 €/Monat | 28.12.2026 |
+| [Trainee Supply Chain (all genders), deutschlandweit, Start April 2027](https://de.foundrole.com/jobs/trainee-supply-chain-deutschlandweit-start-at-coca-cola-europacific-partners-01a2bb5a-fed6-79e8-8b34-b2abbce6838b?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Coca-Cola Europacific Partners | Mönchengladbach, Nordrhein-Westfalen | 5.273 €/Monat | 28.12.2026 |
 | [Pflegefachkraft (m/w/d) mit Perspektive Wohnbereichsleitung – Trainee Versmold](https://de.foundrole.com/jobs/pflegefachkraft-mit-perspektive-wohnbereichsleitung-trainee-at-evangelische-perthes-stiftung-ev-01a2a8e2-3ac3-790f-86a2-054266bbb9ed?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Perthes-Stiftung | Versmold, Nordrhein-Westfalen | 3.476 €/Monat - 3.814 €/Monat | 24.12.2026 |
 | [Trainee (m/d/w) Accounting & Financial Reporting](https://de.foundrole.com/jobs/trainee-accounting-and-financial-reporting-at-dz-bank-01a25b49-2b35-7d85-9fe6-266c867e6c13?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | DZ BANK | Frankfurt am Main, Hessen | 73.000 €/Jahr | 23.12.2026 |
 | [Trainee 4.0 (m/d/w) Operations - Plattformbetreuung & Change Management](https://de.foundrole.com/jobs/trainee-4-0-operations-plattformbetreuung-and-change-management-at-dz-bank-01a25b49-1af4-7f8e-85ed-3f93dfc9f05c?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | DZ BANK | Frankfurt am Main, Hessen | 73.000 €/Jahr | 23.12.2026 |
