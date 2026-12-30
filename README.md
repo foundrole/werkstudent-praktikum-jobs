@@ -1,11 +1,11 @@
 # Werkstudent, Praktikum und Trainee: Jobs in Deutschland
 
-Werkstudent-Jobs, Praktika, Abschlussarbeiten und Trainee-Stellen in Deutschland, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 104. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
+Werkstudent-Jobs, Praktika, Abschlussarbeiten und Trainee-Stellen in Deutschland, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 108. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
 
-## 104 Stellen nach Kategorie
+## 108 Stellen nach Kategorie
 
-- [Werkstudent](#werkstudent): 45
-- [Praktikum](#praktikum): 40
+- [Werkstudent](#werkstudent): 48
+- [Praktikum](#praktikum): 41
 - [Abschlussarbeit](#abschlussarbeit): 3
 - [Trainee und Berufseinstieg](#trainee-und-berufseinstieg): 16
 
@@ -24,6 +24,9 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Werkstudent Bauleitung Rohrleitungsbau (m/w/d)](https://de.foundrole.com/jobs/werkstudent-bauleitung-rohrleitungsbau-at-s-and-v-bau-gmbh-01a2c668-4291-70f7-9ff5-0088588e44e8?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | S&V Bau GmbH | Mainz, Rheinland-Pfalz | 16 €/Std. - 24 €/Std. | 30.12.2026 |
+| [Werkstudent (m/w/d) im Bereich Konzern-Finanzen - Konzern-Controlling in Frankfurt 2027](https://de.foundrole.com/jobs/werkstudent-im-bereich-konzern-finanzen-konzern-controlling-at-dz-bank-01a2c671-37aa-784b-8183-4764c96af9e7?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | DZ BANK | Frankfurt am Main, Hessen | 22 €/Std. | 29.12.2026 |
+| [Werkstudent Digitalisierung (m/w/d)](https://de.foundrole.com/jobs/werkstudent-digitalisierung-at-kluh-01a2c200-f373-7d4b-b2ec-3084de1f4683?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Klüh Cleaning GmbH · Klüh | Düsseldorf, Nordrhein-Westfalen | 15 €/Std. - 15 €/Std. | 29.12.2026 |
 | [Werkstudent (m/w/d) für KI & Social Media](https://de.foundrole.com/jobs/werkstudent-fur-ki-and-social-media-at-dassbach-kuchen-werksverkauf-01a2c1b8-f2c1-7098-8aad-87ca0966f4dc?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Dassbach Küchen Werksverkauf GmbH & Co. KG · Dassbach Küchen Werksverkauf | Berlin, Berlin | 18 €/Std. - 18 €/Std. | 29.12.2026 |
 | [Werkstudent:in Sales Support & Founders Projects (m/w/d)](https://de.foundrole.com/jobs/werkstudent-in-sales-support-and-founders-projects-at-thrive-gmbh-01a2bd41-3dfb-70cf-800d-38c2c19f1f8e?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Thrive GmbH | Berlin, Berlin | 16 €/Std. - 18 €/Std. | 28.12.2026 |
 | [Werkstudent\*in (m/w/d) Shared Service Markt- und Kundenprozesse](https://de.foundrole.com/jobs/werkstudent-shared-service-markt-und-kundenprozesse-at-stadtwerke-augsburg-01a2bd2b-52e5-7029-884e-abc91cae908e?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Stadtwerke Augsburg Holding GmbH · Stadtwerke Augsburg | Augsburg, Bayern | 17 €/Std. - 19 €/Std. | 28.12.2026 |
@@ -74,6 +77,8 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [FH-Praktikanten (m/w/d) Soziale Arbeit](https://de.foundrole.com/jobs/fh-praktikanten-soziale-arbeit-at-erleben-arbeiten-und-lernen-evangelische-jugendhilfe-ev-01a2c5d8-0519-7ce0-8590-37b8f0719c4f?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Erleben, Arbeiten und Lernen - Evangelische Jugendhilfe e.V. | Würzburg, Bayern | 350 €/Monat - 700 €/Monat | 30.12.2026 |
+| [FH-Praktikanten (m/w/d) Soziale Arbeit](https://de.foundrole.com/jobs/fh-praktikanten-soziale-arbeit-at-diakonie-wurzburg-01a2c5a2-4805-7d52-a470-ad039aa07fec?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Diakonie Würzburg | Würzburg, Bayern | 350 €/Monat - 700 €/Monat | 30.12.2026 |
 | [Pharmazeut im Praktikum (PhiP) Technical Development Pharma (m/w/d)](https://de.foundrole.com/jobs/pharmazeut-im-praktikum-technical-development-pharma-at-aspen-bad-oldesloe-gmbh-01a2a8e6-b0cd-7488-af3b-8c61f5eacea9?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Aspen Bad Oldesloe GmbH | Bad Oldesloe, Schleswig-Holstein | 1.200 €/Monat | 28.12.2026 |
 | [Praktikant\*in im Bereich Qualifizierung (m/w/d)](https://de.foundrole.com/jobs/praktikant-im-bereich-qualifizierung-at-bayer-01a2bd03-95d4-718b-a0dd-8abc4c93f3d9?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Bayer | Grenzach-Wyhlen, Baden-Württemberg | 2.395 €/Monat | 28.12.2026 |
 | [Praktikant\*in im International Sustainable Chemistry Collaborative Centre (ISC3), Schwerpunkt Zusammenarbeit mit Privatwirtschaft und Portfolioentwicklung](https://de.foundrole.com/jobs/praktikant-im-international-sustainable-chemistry-collaborative-centre-schwerpunkt-zusammenarbeit-mit-privatwirtschaft-und-portfolioentwicklung-at-deutsche-gesellschaft-fur-internationale-zusammenarbe-01a2bcbd-c32c-7e80-ab87-ff51e69023ad?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH | Eschborn, Hessen | 2.467 €/Monat | 28.12.2026 |
@@ -85,7 +90,6 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 | [Praktikum Power Platform, Data Analytics und KI im Supplier Quality Management](https://de.foundrole.com/jobs/praktikum-power-platform-data-analytics-und-ki-im-supplier-quality-management-at-stihl-01a1f9c6-d527-777a-ac07-c6d3e16ea3db?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | STIHL | Waiblingen, Baden-Württemberg | 2.223 €/Monat | 25.12.2026 |
 | [Praktikum Konzeption eines Kostengünstigen Touch-Sensors](https://de.foundrole.com/jobs/praktikum-konzeption-eines-kostengunstigen-touch-sensors-at-stihl-01a1f9c3-afce-7896-b479-a3fc08f9041f?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | STIHL | Waiblingen, Baden-Württemberg | 2.223 €/Monat | 25.12.2026 |
 | [Bachelor of Arts - Public Management m/w/d - Einführungspraktikum](https://de.foundrole.com/jobs/bachelor-arts-public-management-einfuhrungspraktikum-at-landkreis-biberach-01a2a89e-1c79-791b-9b69-5fc7e73e0981?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Landkreis Biberach | Biberach an der Riß, Baden-Württemberg | 1.549 €/Monat | 25.12.2026 |
-| [Erzieher / Erzieherin im Berufspraktikum (m/w/d)](https://de.foundrole.com/jobs/erzieher-erzieherin-im-berufspraktikum-at-rummelsberger-diakonie-01a2a7f2-ee1d-738d-984a-ad4387df028b?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Rummelsberger Diakonie | Hersbruck, Bayern | 2.119 €/Monat | 25.12.2026 |
 | [Praktikum Vertriebsprojekte](https://de.foundrole.com/jobs/praktikum-vertriebsprojekte-at-lidl-01a0b3c8-e65a-77bd-bfae-18d79b72e5b1?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Lidl | Bietigheim, Baden-Württemberg | 1.300 €/Monat | 24.12.2026 |
 | [Praktikum Warengeschäft](https://de.foundrole.com/jobs/praktikum-warengeschaft-at-lidl-01a21b8f-1a8b-7b2c-bb5e-f4da7533422c?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Lidl | Waldenburg, Sachsen | 1.300 €/Monat | 24.12.2026 |
 | [Praktikum Produktdatenmanagement](https://de.foundrole.com/jobs/praktikum-produktdatenmanagement-at-stihl-01a1f9c6-d521-76ce-a30b-19593a54ead8?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | STIHL | Waiblingen, Baden-Württemberg | 2.223 €/Monat | 24.12.2026 |
