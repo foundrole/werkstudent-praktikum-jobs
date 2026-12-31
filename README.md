@@ -1,13 +1,13 @@
 # Werkstudent, Praktikum und Trainee: Jobs in Deutschland
 
-Werkstudent-Jobs, Praktika, Abschlussarbeiten und Trainee-Stellen in Deutschland, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 108. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
+Werkstudent-Jobs, Praktika, Abschlussarbeiten und Trainee-Stellen in Deutschland, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 111. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
 
-## 108 Stellen nach Kategorie
+## 111 Stellen nach Kategorie
 
 - [Werkstudent](#werkstudent): 48
-- [Praktikum](#praktikum): 41
+- [Praktikum](#praktikum): 43
 - [Abschlussarbeit](#abschlussarbeit): 3
-- [Trainee und Berufseinstieg](#trainee-und-berufseinstieg): 16
+- [Trainee und Berufseinstieg](#trainee-und-berufseinstieg): 17
 
 ## Mehr auf FoundRole
 
@@ -77,6 +77,8 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Intern Business & Web Analytics (f/m/d)](https://de.foundrole.com/jobs/intern-business-and-web-analytics-at-mytheresa-01a2cbb8-80ca-7995-a07f-5a878894d66e?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Mytheresa | Aschheim, Bayern | 2.409 €/Monat | 31.12.2026 |
+| [Praktikant Personalentwicklung (m/w/d)](https://de.foundrole.com/jobs/praktikant-personalentwicklung-at-metro-digital-01a2c75b-f419-7f40-93af-f4480a465171?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | METRO.digital | Düsseldorf, Nordrhein-Westfalen | 2.322 €/Monat | 30.12.2026 |
 | [FH-Praktikanten (m/w/d) Soziale Arbeit](https://de.foundrole.com/jobs/fh-praktikanten-soziale-arbeit-at-erleben-arbeiten-und-lernen-evangelische-jugendhilfe-ev-01a2c5d8-0519-7ce0-8590-37b8f0719c4f?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Erleben, Arbeiten und Lernen - Evangelische Jugendhilfe e.V. | Würzburg, Bayern | 350 €/Monat - 700 €/Monat | 30.12.2026 |
 | [FH-Praktikanten (m/w/d) Soziale Arbeit](https://de.foundrole.com/jobs/fh-praktikanten-soziale-arbeit-at-diakonie-wurzburg-01a2c5a2-4805-7d52-a470-ad039aa07fec?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Diakonie Würzburg | Würzburg, Bayern | 350 €/Monat - 700 €/Monat | 30.12.2026 |
 | [Pharmazeut im Praktikum (PhiP) Technical Development Pharma (m/w/d)](https://de.foundrole.com/jobs/pharmazeut-im-praktikum-technical-development-pharma-at-aspen-bad-oldesloe-gmbh-01a2a8e6-b0cd-7488-af3b-8c61f5eacea9?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Aspen Bad Oldesloe GmbH | Bad Oldesloe, Schleswig-Holstein | 1.200 €/Monat | 28.12.2026 |
@@ -131,9 +133,10 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Trainee Master (m/w/d) für die Beamtenlaufbahn](https://de.foundrole.com/jobs/trainee-master-fur-die-beamtenlaufbahn-at-bayerisches-staatsministerium-fur-wohnen-bau-und-verkehr-01a2c6e7-b501-7474-adbd-8195472862a8?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Bayerisches Staatsministerium für Wohnen, Bau und Verkehr | München, Bayern | 1.855 €/Monat | 30.12.2026 |
+| [Trainee Bachelor (m/w/d) für die Beamtenlaufbahn](https://de.foundrole.com/jobs/trainee-bachelor-fur-die-beamtenlaufbahn-at-bayerisches-staatsministerium-fur-wohnen-bau-und-verkehr-01a2c6e7-6b4d-702d-b71a-f782dfd8f9dc?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Bayerisches Staatsministerium für Wohnen, Bau und Verkehr | München, Bayern | 1.684 €/Monat | 30.12.2026 |
 | [Traineeprogramm für Bachelorabsolventinnen und -absolventen (m/w/d) im Bereich Zahlungsverkehr und Abwicklungssysteme](https://de.foundrole.com/jobs/traineeprogramm-fur-bachelorabsolventinnen-und-absolventen-im-bereich-zahlungsverkehr-und-abwicklungssysteme-at-deutsche-bundesbank-01a2bc5d-4d01-7a4f-9be3-3659062f24cc?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Deutsche Bundesbank | Düsseldorf, Nordrhein-Westfalen | 3.850 €/Monat | 28.12.2026 |
 | [Trainee Wohnbereichsleiter\*in (m/w/d) in Bielefeld Mitte \| Perthes-Haus](https://de.foundrole.com/jobs/trainee-wohnbereichsleiter-mitte-at-ev-johanneswerk-ggmbh-01a2bbfc-e111-75ae-b574-3becf66ccb2e?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | ev. johanneswerk ggmbh | Bielefeld, Nordrhein-Westfalen | 3.874 €/Monat | 28.12.2026 |
-| [Trainee Supply Chain (all genders), deutschlandweit, Start April 2027](https://de.foundrole.com/jobs/trainee-supply-chain-deutschlandweit-start-at-coca-cola-europacific-partners-01a2bb5a-fed6-79e8-8b34-b2abbce6838b?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Coca-Cola Europacific Partners | Mönchengladbach, Nordrhein-Westfalen | 5.273 €/Monat | 28.12.2026 |
 | [Pflegefachkraft (m/w/d) mit Perspektive Wohnbereichsleitung – Trainee Versmold](https://de.foundrole.com/jobs/pflegefachkraft-mit-perspektive-wohnbereichsleitung-trainee-at-evangelische-perthes-stiftung-ev-01a2a8e2-3ac3-790f-86a2-054266bbb9ed?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Perthes-Stiftung | Versmold, Nordrhein-Westfalen | 3.476 €/Monat - 3.814 €/Monat | 24.12.2026 |
 | [Trainee (m/d/w) Accounting & Financial Reporting](https://de.foundrole.com/jobs/trainee-accounting-and-financial-reporting-at-dz-bank-01a25b49-2b35-7d85-9fe6-266c867e6c13?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | DZ BANK | Frankfurt am Main, Hessen | 73.000 €/Jahr | 23.12.2026 |
 | [Trainee 4.0 (m/d/w) Operations - Plattformbetreuung & Change Management](https://de.foundrole.com/jobs/trainee-4-0-operations-plattformbetreuung-and-change-management-at-dz-bank-01a25b49-1af4-7f8e-85ed-3f93dfc9f05c?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | DZ BANK | Frankfurt am Main, Hessen | 73.000 €/Jahr | 23.12.2026 |
