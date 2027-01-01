@@ -1,13 +1,13 @@
 # Werkstudent, Praktikum und Trainee: Jobs in Deutschland
 
-Werkstudent-Jobs, Praktika, Abschlussarbeiten und Trainee-Stellen in Deutschland, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 111. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
+Werkstudent-Jobs, Praktika, Abschlussarbeiten und Trainee-Stellen in Deutschland, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 117. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
 
-## 111 Stellen nach Kategorie
+## 117 Stellen nach Kategorie
 
-- [Werkstudent](#werkstudent): 48
+- [Werkstudent](#werkstudent): 50
 - [Praktikum](#praktikum): 43
 - [Abschlussarbeit](#abschlussarbeit): 3
-- [Trainee und Berufseinstieg](#trainee-und-berufseinstieg): 17
+- [Trainee und Berufseinstieg](#trainee-und-berufseinstieg): 21
 
 ## Mehr auf FoundRole
 
@@ -24,6 +24,8 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Werkstudent:in Vertriebsanalyse Bank (w/m/d) \>17€/Std.](https://de.foundrole.com/jobs/werkstudent-in-vertriebsanalyse-bank-at-mittelbrandenburgische-sparkasse-01a2d0fb-6a66-79a7-b5d4-4581ee166da4?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Mittelbrandenburgische Sparkasse | Potsdam, Brandenburg | 17 €/Std. | 01.01.2027 |
+| [Werkstudent Jura (m/w/d) – Legal & Vertragsmanagement](https://de.foundrole.com/jobs/werkstudent-jura-legal-and-vertragsmanagement-at-wiese-dental-01a2cc15-3cae-7961-a5af-b6c7b571b837?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Wiese Dental | München, Bayern | 1.900 €/Monat - 4.000 €/Monat | 31.12.2026 |
 | [Werkstudent Bauleitung Rohrleitungsbau (m/w/d)](https://de.foundrole.com/jobs/werkstudent-bauleitung-rohrleitungsbau-at-s-and-v-bau-gmbh-01a2c668-4291-70f7-9ff5-0088588e44e8?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | S&V Bau GmbH | Mainz, Rheinland-Pfalz | 16 €/Std. - 24 €/Std. | 30.12.2026 |
 | [Werkstudent (m/w/d) im Bereich Konzern-Finanzen - Konzern-Controlling in Frankfurt 2027](https://de.foundrole.com/jobs/werkstudent-im-bereich-konzern-finanzen-konzern-controlling-at-dz-bank-01a2c671-37aa-784b-8183-4764c96af9e7?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | DZ BANK | Frankfurt am Main, Hessen | 22 €/Std. | 29.12.2026 |
 | [Werkstudent Digitalisierung (m/w/d)](https://de.foundrole.com/jobs/werkstudent-digitalisierung-at-kluh-01a2c200-f373-7d4b-b2ec-3084de1f4683?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Klüh Cleaning GmbH · Klüh | Düsseldorf, Nordrhein-Westfalen | 15 €/Std. - 15 €/Std. | 29.12.2026 |
@@ -77,6 +79,8 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Praktikant:in Eventmanagement (m/w/d)](https://de.foundrole.com/jobs/praktikant-in-eventmanagement-at-beeftea-group-gmbh-01a2cccc-b931-7388-b931-d570b07539a1?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | BEEFTEA group GmbH | Berlin, Berlin | 650 €/Monat | 31.12.2026 |
+| [(Pharmazie-)Praktikant\*in im Bereich Quality Assurance für 2027 & 2028 (m/w/d)](https://de.foundrole.com/jobs/pharmazie-praktikant-im-bereich-quality-assurance-fur-at-bayer-01a2cca9-3345-7d87-9230-fe8aa0a83072?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Bayer | Darmstadt, Hessen | 2.395 €/Monat | 31.12.2026 |
 | [Intern Business & Web Analytics (f/m/d)](https://de.foundrole.com/jobs/intern-business-and-web-analytics-at-mytheresa-01a2cbb8-80ca-7995-a07f-5a878894d66e?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Mytheresa | Aschheim, Bayern | 2.409 €/Monat | 31.12.2026 |
 | [Praktikant Personalentwicklung (m/w/d)](https://de.foundrole.com/jobs/praktikant-personalentwicklung-at-metro-digital-01a2c75b-f419-7f40-93af-f4480a465171?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | METRO.digital | Düsseldorf, Nordrhein-Westfalen | 2.322 €/Monat | 30.12.2026 |
 | [FH-Praktikanten (m/w/d) Soziale Arbeit](https://de.foundrole.com/jobs/fh-praktikanten-soziale-arbeit-at-erleben-arbeiten-und-lernen-evangelische-jugendhilfe-ev-01a2c5d8-0519-7ce0-8590-37b8f0719c4f?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Erleben, Arbeiten und Lernen - Evangelische Jugendhilfe e.V. | Würzburg, Bayern | 350 €/Monat - 700 €/Monat | 30.12.2026 |
@@ -91,7 +95,6 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 | [Praktikum organische Synthese](https://de.foundrole.com/jobs/praktikum-organische-synthese-at-roche-01a2b336-6bb5-7689-8fc1-004c0c77de07?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Roche | Penzberg, Bayern | 2.382 €/Monat | 26.12.2026 |
 | [Praktikum Power Platform, Data Analytics und KI im Supplier Quality Management](https://de.foundrole.com/jobs/praktikum-power-platform-data-analytics-und-ki-im-supplier-quality-management-at-stihl-01a1f9c6-d527-777a-ac07-c6d3e16ea3db?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | STIHL | Waiblingen, Baden-Württemberg | 2.223 €/Monat | 25.12.2026 |
 | [Praktikum Konzeption eines Kostengünstigen Touch-Sensors](https://de.foundrole.com/jobs/praktikum-konzeption-eines-kostengunstigen-touch-sensors-at-stihl-01a1f9c3-afce-7896-b479-a3fc08f9041f?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | STIHL | Waiblingen, Baden-Württemberg | 2.223 €/Monat | 25.12.2026 |
-| [Bachelor of Arts - Public Management m/w/d - Einführungspraktikum](https://de.foundrole.com/jobs/bachelor-arts-public-management-einfuhrungspraktikum-at-landkreis-biberach-01a2a89e-1c79-791b-9b69-5fc7e73e0981?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Landkreis Biberach | Biberach an der Riß, Baden-Württemberg | 1.549 €/Monat | 25.12.2026 |
 | [Praktikum Vertriebsprojekte](https://de.foundrole.com/jobs/praktikum-vertriebsprojekte-at-lidl-01a0b3c8-e65a-77bd-bfae-18d79b72e5b1?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Lidl | Bietigheim, Baden-Württemberg | 1.300 €/Monat | 24.12.2026 |
 | [Praktikum Warengeschäft](https://de.foundrole.com/jobs/praktikum-warengeschaft-at-lidl-01a21b8f-1a8b-7b2c-bb5e-f4da7533422c?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Lidl | Waldenburg, Sachsen | 1.300 €/Monat | 24.12.2026 |
 | [Praktikum Produktdatenmanagement](https://de.foundrole.com/jobs/praktikum-produktdatenmanagement-at-stihl-01a1f9c6-d521-76ce-a30b-19593a54ead8?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | STIHL | Waiblingen, Baden-Württemberg | 2.223 €/Monat | 24.12.2026 |
@@ -119,7 +122,6 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 | [Schülerpraktikum im kaufmännischen Bereich (m/w/d)](https://de.foundrole.com/jobs/schulerpraktikum-im-kaufmannischen-bereich-at-carrier-01a29b2e-d2c4-784b-a8be-568215f6850e?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Carrier | Allendorf, Hessen | 4.680 €/Jahr - 31.200 €/Jahr | 21.12.2026 |
 | [Praktikum Vertrieb](https://de.foundrole.com/jobs/praktikum-vertrieb-at-lidl-01a0b3c8-bfcf-7fbc-b38f-351a8790e718?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Lidl | Wöllstein, Rheinland-Pfalz | 1.300 €/Monat | 21.12.2026 |
 | [Praktikant (m/w/d) Sommersemester 2027 \| Soziale Arbeit in Penzberg](https://de.foundrole.com/jobs/soziale-arbeit-at-diakonie-munchen-und-oberbayern-01a29a87-5327-7e54-ab14-f775eadabf14?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Psychische Gesundheit · Diakonie München und Oberbayern | Penzberg, Bayern | 600 €/Monat | 21.12.2026 |
-| [Pflichtpraktikum Marketing & Digital Business (m/w/d)](https://de.foundrole.com/jobs/pflichtpraktikum-marketing-and-digital-business-at-dksh-01a208d7-03c7-7109-bfa5-3a9ce48787d6?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | DKSH | Hamburg, Hamburg | 1.000 €/Monat | 21.12.2026 |
 
 ## Abschlussarbeit
 
@@ -133,10 +135,14 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Trainee (m/w/d) Strategie & Geschäftsentwicklung](https://de.foundrole.com/jobs/trainee-strategie-and-geschaftsentwicklung-at-ardor-01a20d55-8cbc-760c-a378-c04f3eb47c02?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Ardor | Berlin, Berlin | 2.500 €/Monat | 01.01.2027 |
+| [Sozialarbeiter / Heilerziehungspfleger (m/w/d) - Trainee pädagogische Führungskraft](https://de.foundrole.com/jobs/sozialarbeiter-heilerziehungspfleger-trainee-padagogische-fuhrungskraft-at-alexianer-gmbh-01a2ce6f-322c-7395-90ac-39a6f8903307?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Alexianer GmbH | Aachen, Nordrhein-Westfalen | 3.579 €/Monat - 5.455 €/Monat | 31.12.2026 |
+| [Trainee zum/zur Lehrer:in (all genders) an der Pflegeschule](https://de.foundrole.com/jobs/trainee-zum-zur-lehrer-in-der-pflegeschule-at-universitatsklinikum-hamburg-eppendorf-01a2cf15-1912-750b-9ff8-b9af5b201d57?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Universitätsklinikum Hamburg-Eppendorf · Universitätsklinikum Hamburg Eppendorf | Hamburg, Hamburg | 49.000 €/Jahr - 68.900 €/Jahr | 31.12.2026 |
 | [Trainee Master (m/w/d) für die Beamtenlaufbahn](https://de.foundrole.com/jobs/trainee-master-fur-die-beamtenlaufbahn-at-bayerisches-staatsministerium-fur-wohnen-bau-und-verkehr-01a2c6e7-b501-7474-adbd-8195472862a8?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Bayerisches Staatsministerium für Wohnen, Bau und Verkehr | München, Bayern | 1.855 €/Monat | 30.12.2026 |
 | [Trainee Bachelor (m/w/d) für die Beamtenlaufbahn](https://de.foundrole.com/jobs/trainee-bachelor-fur-die-beamtenlaufbahn-at-bayerisches-staatsministerium-fur-wohnen-bau-und-verkehr-01a2c6e7-6b4d-702d-b71a-f782dfd8f9dc?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Bayerisches Staatsministerium für Wohnen, Bau und Verkehr | München, Bayern | 1.684 €/Monat | 30.12.2026 |
 | [Traineeprogramm für Bachelorabsolventinnen und -absolventen (m/w/d) im Bereich Zahlungsverkehr und Abwicklungssysteme](https://de.foundrole.com/jobs/traineeprogramm-fur-bachelorabsolventinnen-und-absolventen-im-bereich-zahlungsverkehr-und-abwicklungssysteme-at-deutsche-bundesbank-01a2bc5d-4d01-7a4f-9be3-3659062f24cc?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Deutsche Bundesbank | Düsseldorf, Nordrhein-Westfalen | 3.850 €/Monat | 28.12.2026 |
 | [Trainee Wohnbereichsleiter\*in (m/w/d) in Bielefeld Mitte \| Perthes-Haus](https://de.foundrole.com/jobs/trainee-wohnbereichsleiter-mitte-at-ev-johanneswerk-ggmbh-01a2bbfc-e111-75ae-b574-3becf66ccb2e?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | ev. johanneswerk ggmbh | Bielefeld, Nordrhein-Westfalen | 3.874 €/Monat | 28.12.2026 |
+| [Trainee Supply Chain (all genders), deutschlandweit, Start April 2027](https://de.foundrole.com/jobs/trainee-supply-chain-deutschlandweit-start-at-coca-cola-europacific-partners-01a2bb5a-fed6-79e8-8b34-b2abbce6838b?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Coca-Cola Europacific Partners | Mönchengladbach, Nordrhein-Westfalen | 5.273 €/Monat | 28.12.2026 |
 | [Pflegefachkraft (m/w/d) mit Perspektive Wohnbereichsleitung – Trainee Versmold](https://de.foundrole.com/jobs/pflegefachkraft-mit-perspektive-wohnbereichsleitung-trainee-at-evangelische-perthes-stiftung-ev-01a2a8e2-3ac3-790f-86a2-054266bbb9ed?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Perthes-Stiftung | Versmold, Nordrhein-Westfalen | 3.476 €/Monat - 3.814 €/Monat | 24.12.2026 |
 | [Trainee (m/d/w) Accounting & Financial Reporting](https://de.foundrole.com/jobs/trainee-accounting-and-financial-reporting-at-dz-bank-01a25b49-2b35-7d85-9fe6-266c867e6c13?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | DZ BANK | Frankfurt am Main, Hessen | 73.000 €/Jahr | 23.12.2026 |
 | [Trainee 4.0 (m/d/w) Operations - Plattformbetreuung & Change Management](https://de.foundrole.com/jobs/trainee-4-0-operations-plattformbetreuung-and-change-management-at-dz-bank-01a25b49-1af4-7f8e-85ed-3f93dfc9f05c?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | DZ BANK | Frankfurt am Main, Hessen | 73.000 €/Jahr | 23.12.2026 |
