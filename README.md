@@ -1,10 +1,10 @@
 # Werkstudent, Praktikum und Trainee: Jobs in Deutschland
 
-Werkstudent-Jobs, Praktika, Abschlussarbeiten und Trainee-Stellen in Deutschland, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 117. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
+Werkstudent-Jobs, Praktika, Abschlussarbeiten und Trainee-Stellen in Deutschland, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 115. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
 
-## 117 Stellen nach Kategorie
+## 115 Stellen nach Kategorie
 
-- [Werkstudent](#werkstudent): 50
+- [Werkstudent](#werkstudent): 48
 - [Praktikum](#praktikum): 43
 - [Abschlussarbeit](#abschlussarbeit): 3
 - [Trainee und Berufseinstieg](#trainee-und-berufseinstieg): 21
@@ -45,8 +45,6 @@ Weitere [Werkstudent-Jobs auf FoundRole](https://de.foundrole.com/jobs?query=Wer
 | [Werkstudent (m/w/d) im Bereich Lager und Versand](https://de.foundrole.com/jobs/werkstudent-im-bereich-lager-und-versand-at-heizungsdiscount24-gmbh-01a2a3ec-a07a-7337-8aff-19dc4f625088?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | HeizungsDiscount24 GmbH | Gießen, Hessen | 14 €/Std. - 14 €/Std. | 23.12.2026 |
 | [Werkstudent Student Services (m/w/d)](https://de.foundrole.com/jobs/werkstudent-student-services-at-ucm-01a2a371-4a66-7b23-9c36-444f0849000e?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | ucm | Berlin, Berlin | 18 €/Std. | 23.12.2026 |
 | [Werkstudent E-Learning & KI-gestützte Content-Produktion (m/w/d)](https://de.foundrole.com/jobs/werkstudent-e-learning-and-ki-gestutzte-content-produktion-at-akdb-01a2a32e-9fef-7e29-91ff-011057b23fc3?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | AKDB | München, Bayern | 15 €/Std. - 18 €/Std. | 23.12.2026 |
-| [Werkstudent Verfahrenstechnik im Anlagenbau (m/w/d)](https://de.foundrole.com/jobs/werkstudent-verfahrenstechnik-im-anlagenbau-at-plant-ing-01a2a1a8-adf2-78bc-b3aa-34ef7410537e?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | planting | Eschborn, Hessen | 14.000 €/Jahr - 17.000 €/Jahr | 23.12.2026 |
-| [Werkstudent Elektrotechnik / EMSR (m/w/d)](https://de.foundrole.com/jobs/werkstudent-elektrotechnik-emsr-at-plant-ing-01a2a1a8-adf1-7f59-90f3-d690d616a0b0?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | planting | Eschborn, Hessen | 14.000 €/Jahr - 17.000 €/Jahr | 23.12.2026 |
 | [Werkstudent\*in (m/w/d) Umwelt- und Verfahrenstechnik](https://de.foundrole.com/jobs/werkstudentin-umwelt-und-verfahrenstechnik-at-stadtwerke-augsburg-01a2a2df-3434-7977-86ea-4e3fc5219ca1?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Stadtwerke Augsburg Holding GmbH · Stadtwerke Augsburg | Augsburg, Bayern | 17 €/Std. - 19 €/Std. | 23.12.2026 |
 | [Alltagsbegleiter/in (Minijob, Teil- oder Vollzeit, Werkstudent)](https://de.foundrole.com/jobs/alltagsbegleiter-in-at-seniorcare-01a0b3c1-b782-7d8d-aea6-0ab3f43c121b?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Seniorcare | München, Bayern | 15 €/Std. - 17 €/Std. | 23.12.2026 |
 | [Haushaltshilfe (Minijob, Teil- oder Vollzeit, Werkstudent)](https://de.foundrole.com/jobs/haushaltshilfe-at-seniorcare-01a2a29b-35d6-77f7-8142-3960e2325453?utm_source=github&utm_medium=repo&utm_campaign=de-werkstudent-praktikum) | Seniorcare | München, Bayern | 15 €/Std. - 17 €/Std. | 23.12.2026 |
